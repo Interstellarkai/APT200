@@ -1,7 +1,7 @@
 {
   "dependencies": {
     "bootstrap": "^5.3.9",
-    "react-router-dom": "^7.18.7",
+    "react-router-dom": "^7.18.8",
     "socket.io-client": "^4.8.4"
   }
 }
